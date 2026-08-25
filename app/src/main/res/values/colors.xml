@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_primary">#3B5BDB</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#DDE1FF</color>
+    <color name="md_on_primary_container">#001257</color>
+
+    <color name="md_secondary">#5A5D72</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#DFE1F9</color>
+    <color name="md_on_secondary_container">#171A2C</color>
+
+    <color name="md_tertiary">#77536D</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_tertiary_container">#FFD8EE</color>
+    <color name="md_on_tertiary_container">#2D1228</color>
+
+    <color name="md_background">#FDFBFF</color>
+    <color name="md_on_background">#1A1B23</color>
+    <color name="md_surface">#FDFBFF</color>
+    <color name="md_on_surface">#1A1B23</color>
+
+    <color name="md_surface_variant">#E2E1EC</color>
+    <color name="md_on_surface_variant">#45464F</color>
+
+    <color name="md_error">#BA1A1A</color>
+    <color name="md_on_error">#FFFFFF</color>
+
+    <color name="accent_images">#FF6B9D</color>
+    <color name="accent_documents">#4D96FF</color>
+    <color name="accent_apks">#FFB84D</color>
+    <color name="accent_sms">#6BCB77</color>
+    <color name="accent_videos">#9D4EDD</color>
+    <color name="accent_audio">#FF7B54</color>
+
+    <color name="ic_launcher_background">#3B5BDB</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray_light">#E0E0E0</color>
+</resources>

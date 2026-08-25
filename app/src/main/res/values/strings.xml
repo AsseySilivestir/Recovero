@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">Recovero</string>
+    <string name="app_tagline">File &amp; SMS Recovery</string>
+
+    <string name="cat_images">Images</string>
+    <string name="cat_documents">Documents</string>
+    <string name="cat_apks">Apps (APK)</string>
+    <string name="cat_sms">SMS Messages</string>
+    <string name="cat_videos">Videos</string>
+    <string name="cat_audio">Audio</string>
+
+    <string name="cat_images_desc">JPG, PNG, WEBP, GIF</string>
+    <string name="cat_documents_desc">PDF, DOC, XLS, PPT, TXT</string>
+    <string name="cat_apks_desc">Installed apps &amp; side-loaded APKs</string>
+    <string name="cat_sms_desc">Inbox &amp; sent messages</string>
+    <string name="cat_videos_desc">MP4, 3GP, MKV</string>
+    <string name="cat_audio_desc">MP3, M4A, OGG, WAV</string>
+
+    <string name="action_scan">Scan</string>
+    <string name="action_recover_selected">Recover Selected</string>
+    <string name="action_select_all">Select All</string>
+    <string name="action_clear_selection">Clear</string>
+    <string name="action_export">Export</string>
+    <string name="action_about">About</string>
+    <string name="action_back">Back</string>
+
+    <string name="status_scanning">Scanning…</string>
+    <string name="status_done">Scan complete</string>
+    <string name="status_empty">No items found</string>
+    <string name="status_recovering">Recovering %1$d of %2$d…</string>
+    <string name="status_recovered">Recovered %1$d item(s) to %2$s</string>
+
+    <string name="about_title">About Recovero</string>
+    <string name="about_body">Recovero scans your device\'s MediaStore, SMS provider, and PackageManager to find and back up existing images, documents, videos, audio files, SMS messages, and installed app APKs.\n\nDue to Android\'s security model, truly deleted files cannot be recovered without root access. This app instead finds files that are still on disk but may be hard to locate manually, and lets you copy them to a safe backup folder.</string>
+    <string name="about_version">Version 1.0</string>
+
+    <string name="perm_rationale">Recovero needs storage and SMS permissions to scan and recover your files and messages. Please grant the requested permissions.</string>
+    <string name="perm_denied">Permissions denied. Some categories may not work.</string>
+
+    <string name="hint_search">Search…</string>
+    <string name="label_count">%d items</string>
+    <string name="label_size">Size: %s</string>
+    <string name="label_path">Path: %s</string>
+    <string name="label_date">Modified: %s</string>
+    <string name="label_address">From: %s</string>
+    <string name="label_body">Message</string>
+    <string name="label_total">Total: %1$d items (%2$s)</string>
+    <string name="label_recovered_path">Saved to: %s</string>
+    <string name="label_sms_count">%d messages</string>
+    <string name="label_export_sms">Export to JSON</string>
+    <string name="sms_exported">Exported %1$d SMS to %2$s</string>
+
+    <string name="channel_scan_name">Scan Service</string>
+    <string name="channel_scan_desc">Shows scan progress notifications</string>
+</resources>
